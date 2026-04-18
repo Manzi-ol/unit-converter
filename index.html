@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit Converter — #04 of 100 Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="badge">#04 / 100 Projects</div>
+      <h1>Unit Converter</h1>
+      <p class="subtitle">Convert lengths, weights, temperatures &amp; areas instantly</p>
+    </header>
+
+    <nav class="category-tabs" role="tablist">
+      <button class="tab active" data-category="length" role="tab" aria-selected="true">Length</button>
+      <button class="tab" data-category="weight" role="tab" aria-selected="false">Weight</button>
+      <button class="tab" data-category="temperature" role="tab" aria-selected="false">Temperature</button>
+      <button class="tab" data-category="area" role="tab" aria-selected="false">Area</button>
+    </nav>
+
+    <main class="card">
+      <div class="converter-grid">
+        <div class="field-group">
+          <label for="from-value">Value</label>
+          <input type="number" id="from-value" placeholder="Enter value…" autocomplete="off" />
+        </div>
+
+        <div class="field-group">
+          <label for="from-unit">From</label>
+          <select id="from-unit"></select>
+        </div>
+
+        <div class="swap-col">
+          <button id="swap-btn" title="Swap units" aria-label="Swap from and to units">⇄</button>
+        </div>
+
+        <div class="field-group">
+          <label for="to-unit">To</label>
+          <select id="to-unit"></select>
+        </div>
+      </div>
+
+      <div class="result-display" id="result-display">
+        <span class="result-number" id="result-number">—</span>
+        <span class="result-unit" id="result-unit"></span>
+      </div>
+
+      <div class="formula-box" id="formula-box">
+        <span class="formula-label">Formula</span>
+        <span id="formula-text">Select units and enter a value to see the formula.</span>
+      </div>
+    </main>
+
+    <footer>Part of <a href="https://github.com/manzi" target="_blank" rel="noopener">Manzi's 100 GitHub Projects Roadmap</a></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
