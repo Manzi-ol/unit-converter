@@ -1,26 +1,49 @@
 # Unit Converter
 
-**#04 of Manzi's 100 GitHub Projects Roadmap**
+> Convert between units of **length, weight, temperature, and area** — instantly, with a clean UI.
 
-A clean, dark-themed unit converter that handles Length, Weight, Temperature, and Area — all in the browser with zero dependencies.
-
-## Features
-
-- **4 categories:** Length, Weight, Temperature, Area
-- **Length units:** mm, cm, m, km, in, ft, yd, mi
-- **Weight units:** mg, g, kg, t, oz, lb
-- **Temperature units:** Celsius, Fahrenheit, Kelvin
-- **Area units:** mm², cm², m², km², ft², acre
-- Swap button (⇄) to instantly flip from/to units
-- Displays the conversion formula below the result
-- Large, readable result display with green accent
-- Category tabs at the top for fast switching
-- Fully responsive layout
-
-## Usage
-
-Open `index.html` in your browser — no build step needed.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
 ---
 
-Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/manzi)
+## Features
+
+- **4 categories** — Length, Weight, Temperature, Area
+- Live conversion as you type
+- Swap input and output units with one click
+- Conversion formula displayed below the result
+- All results rounded to 6 significant figures
+- Responsive — works on mobile
+- No install needed — open `index.html` directly
+
+---
+
+## Run
+
+```bash
+git clone https://github.com/Manzi-ol/unit-converter
+# Open index.html in your browser
+```
+
+---
+
+## Supported Units
+
+| Category | Units |
+|----------|-------|
+| Length | km, m, cm, mm, mile, yard, foot, inch |
+| Weight | kg, g, mg, tonne, lb, oz |
+| Temperature | Celsius, Fahrenheit, Kelvin |
+| Area | km², m², cm², hectare, acre, ft² |
+
+---
+
+## Tech Stack
+
+- **Vanilla JavaScript** — Conversion formulas
+- **HTML5 / CSS3** — UI
+
+---
+
+*Part of [Manzi's 100 GitHub Projects Roadmap](https://github.com/Manzi-ol) · Project #04*
